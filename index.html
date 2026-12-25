@@ -36,30 +36,32 @@
 </head>
 <body>
 <div class="wrap">
-  <p class="tip">这是浏览器预览（版本 20261225153842）。PCL 里点右上角按钮会在各组之间轮换。</p>
+  <p class="tip">这是浏览器预览（版本 20261225205109）。PCL 里点右上角按钮会在各组之间轮换。</p>
   <div class="card">
     <div class="card-head">
       <h1>MC 冷知识</h1>
       <button class="refresh" onclick="reroll()" title="换一批">&#10227;</button>
     </div>
     <div id="facts">        <div class="fact">
-          <div class="fact-title">1. 唱片机</div>
-          <div class="fact-text">使用钻石作为唱片机合成配方的一部分可能是参考了爱迪生留声机使用的钻石指针。</div>
+          <div class="fact-title">1. 铁砧</div>
+          <div class="fact-text">铁砧的下落参考了常见的卡通比喻。</div>
         </div>
         <div class="fact">
-          <div class="fact-title">2. 毒马铃薯块</div>
-          <div class="fact-text">合成1个四重压缩毒马铃薯块需要59049个毒马铃薯。</div>
+          <div class="fact-title">2. 铜制号角</div>
+          <div class="fact-text">铜制号角被移除的原因是其未能满足开发者的设计目标。</div>
+            <div class="fact-sub">· 在一篇推文中，Kingbdogz提到铜制号角的设计初衷更多是出于社交目的而非游戏玩法考量。</div>
         </div>
         <div class="fact">
-          <div class="fact-title">3. 悬挂式告示牌</div>
-          <div class="fact-text">对告示牌和悬挂式告示牌使用荧光墨囊后文本的发光描边，其实是在原文本的图层下偏移生成数个发光文本营造出的假象。游戏总共会渲染文本9次，因此会对性能造成严重的负面影响。</div>
+          <div class="fact-title">3. 下落的方块</div>
+          <div class="fact-text">下落的方块无法继续下落时会尝试放置自身对应的方块，如果此时所在位置被不完整方块（如火把、放置于方块下半的活板门）占用，就会掉落为物品。</div>
+            <div class="fact-sub">· 如果下落的方块可以穿过该方块继续掉落，那么其不会被破坏。</div>
         </div>
 </div>
   </div>
   <div class="card">
     <div class="info-head">
       <h2>PCL2 MC 冷知识主页</h2>
-      <span class="ver">版本 153842</span>
+      <span class="ver">版本 205109</span>
     </div>
     <div class="info-btns">
       <a href="https://github.com/Dory815/pcl-mc-trivia" target="_blank">GitHub</a>
